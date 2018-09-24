@@ -39,5 +39,6 @@
 * [Tracker](https://www.pivotaltracker.com/n/projects/2197936)
 * [Google Drive](https://drive.google.com/drive/folders/1kHNjzytg5pCc7aiAri3fSJQSpas1lFiR)
 * [Wireframe-макет](https://ninjamock.com/s/4NDGMTx)
+* [Риски](https://docs.google.com/document/d/1XZbawmpZGtKF4Y0ZrXxVf2vn9rjaueo9-MPVKouSFHc/edit)
 
 Диаграмма активностей и прочие файлы по проекту лежат на [Google Drive](https://drive.google.com/drive/folders/1kHNjzytg5pCc7aiAri3fSJQSpas1lFiR).
