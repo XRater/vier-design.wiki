@@ -38,6 +38,5 @@
 ## Основные информационные ресурсы
 * [Tracker](https://www.pivotaltracker.com/n/projects/2197936)
 * [Wireframe-макет](https://ninjamock.com/s/4NDGMTx)
-* [Google Drive](https://drive.google.com/drive/folders/1kHNjzytg5pCc7aiAri3fSJQSpas1lFiR)
 
-Диаграмма активностей и прочие файлы по проекту лежат на [Google Drive](https://drive.google.com/drive/folders/1kHNjzytg5pCc7aiAri3fSJQSpas1lFiR).
+Все документы по проекту лежат на [Google Drive](https://drive.google.com/drive/folders/1kHNjzytg5pCc7aiAri3fSJQSpas1lFiR).
